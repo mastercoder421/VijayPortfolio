@@ -1,4 +1,4 @@
-Live Demo - (https://vijay-maheshwari.vercel.app)
+Live Demo - https://vijay-maheshwari.vercel.app
 
 # Hi, I'm Vijay Maheshwari
 
